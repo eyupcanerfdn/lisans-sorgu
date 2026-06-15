@@ -120,8 +120,8 @@ st.markdown("""
 st.sidebar.markdown('<div class="sidebar-title">⚙️ Kontrol Paneli</div>', unsafe_allow_html=True)
 
 st.sidebar.subheader("🔑 Goldenlig Yönetici Girişi")
-gl_email = st.sidebar.text_input("Yönetici E-posta", value="eyupcanerfdn@gmail.com")
-gl_password = st.sidebar.text_input("Şifre", value="12345678", type="password")
+gl_email = st.sidebar.text_input("Yönetici E-posta", value="")
+gl_password = st.sidebar.text_input("Şifre", value="", type="password")
 
 st.sidebar.subheader("🛡️ Tarayıcı Yapılandırması")
 headless_mode = st.sidebar.checkbox("Arka Planda Çalıştır (Headless)", value=False, 
